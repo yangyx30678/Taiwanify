@@ -3,6 +3,12 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+# TXT
+.txt
+
+# JAVA files
+Cobblemon-fabric-1.6.1+1.21.1-tw.jar
+
 # C extensions
 *.so
 
